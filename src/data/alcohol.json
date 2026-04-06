@@ -1,0 +1,180 @@
+[
+  {
+    "id": 1,
+    "type": "Whiskey",
+    "name": "Jameson",
+    "price": 30,
+    "currency": "USD",
+    "countryOfOrigin": "Ireland",
+    "description": "Smooth Irish blended whiskey with notes of vanilla and toasted wood.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 2,
+    "type": "Whiskey",
+    "name": "Jack Daniels",
+    "price": 35,
+    "currency": "USD",
+    "countryOfOrigin": "USA",
+    "description": "Classic Tennessee whiskey with a mellow flavor and hints of caramel.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 3,
+    "type": "Whiskey",
+    "name": "Chivas Regal 12",
+    "price": 45,
+    "currency": "USD",
+    "countryOfOrigin": "Scotland",
+    "description": "Premium blended Scotch whisky aged 12 years, rich and smooth.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 4,
+    "type": "Whiskey",
+    "name": "Glenlivet",
+    "price": 50,
+    "currency": "USD",
+    "countryOfOrigin": "Scotland",
+    "description": "Single malt Scotch whisky with fruity and floral notes.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 5,
+    "type": "Gin",
+    "name": "Beefeater",
+    "price": 25,
+    "currency": "USD",
+    "countryOfOrigin": "England",
+    "description": "London dry gin with bold juniper and citrus flavors.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 6,
+    "type": "Gin",
+    "name": "Bombay Sapphire",
+    "price": 28,
+    "currency": "USD",
+    "countryOfOrigin": "England",
+    "description": "Distinctive gin infused with botanicals, smooth and aromatic.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 7,
+    "type": "Gin",
+    "name": "Tanqueray",
+    "price": 30,
+    "currency": "USD",
+    "countryOfOrigin": "England",
+    "description": "Classic gin with strong juniper character and crisp finish.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 8,
+    "type": "Gin",
+    "name": "Hendrick's",
+    "price": 35,
+    "currency": "USD",
+    "countryOfOrigin": "Scotland",
+    "description": "Unique gin infused with cucumber and rose petals.",
+    "volume": 0.7,
+    "abv": 41
+  },
+  {
+    "id": 9,
+    "type": "Rum",
+    "name": "Havana Club",
+    "price": 28,
+    "currency": "USD",
+    "countryOfOrigin": "Cuba",
+    "description": "Popular Cuban rum with balanced flavor, perfect for cocktails.",
+    "volume": 0.7,
+    "abv": 37.5
+  },
+  {
+    "id": 10,
+    "type": "Rum",
+    "name": "Santiago de Cuba",
+    "price": 32,
+    "currency": "USD",
+    "countryOfOrigin": "Cuba",
+    "description": "Traditional Cuban rum with smooth taste and light sweetness.",
+    "volume": 0.7,
+    "abv": 38
+  },
+  {
+    "id": 11,
+    "type": "Rum",
+    "name": "Don Papa",
+    "price": 50,
+    "currency": "USD",
+    "countryOfOrigin": "Philippines",
+    "description": "Sweet and fruity rum with hints of vanilla and honey.",
+    "volume": 0.7,
+    "abv": 40
+
+    
+  },
+  {
+    "id": 12,
+    "type": "Rum",
+    "name": "Zacapa",
+    "price": 55,
+    "currency": "USD",
+    "countryOfOrigin": "Guatemala",
+    "description": "Premium aged rum with notes of caramel, vanilla, and spices.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 13,
+    "type": "Tequila",
+    "name": "Olmeca",
+    "price": 27,
+    "currency": "USD",
+    "countryOfOrigin": "Mexico",
+    "description": "Smooth tequila with herbal notes, ideal for shots and cocktails.",
+    "volume": 0.7,
+    "abv": 38
+  },
+  {
+    "id": 14,
+    "type": "Tequila",
+    "name": "El Jimador",
+    "price": 30,
+    "currency": "USD",
+    "countryOfOrigin": "Mexico",
+    "description": "Authentic tequila made from 100% agave, crisp and fresh.",
+    "volume": 0.7,
+    "abv": 38
+  },
+  {
+    "id": 15,
+    "type": "Tequila",
+    "name": "Espolon",
+    "price": 35,
+    "currency": "USD",
+    "countryOfOrigin": "Mexico",
+    "description": "Vibrant tequila with fruity and spicy notes.",
+    "volume": 0.7,
+    "abv": 40
+  },
+  {
+    "id": 16,
+    "type": "Tequila",
+    "name": "Jose Cuervo",
+    "price": 33,
+    "currency": "USD",
+    "countryOfOrigin": "Mexico",
+    "description": "World-famous tequila with balanced flavor, widely used in cocktails.",
+    "volume": 0.7,
+    "abv": 38
+  }
+]
