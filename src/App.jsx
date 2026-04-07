@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import "./App.css";
+import "./App.scss";
 import AlcoholCard from "./components/AlcoholCard";
 
 function App() {
@@ -32,9 +32,9 @@ function App() {
     return <div>Error: {error}</div>;
   }
   return (
-    <div className="App">
-      <h1>Alcohol Catalog</h1>
-      <div className="catalog">
+    <div className="app">
+      <h1 className="app__title">Alcohol Catalog</h1>
+      <div className="app__catalog">
         {alcohols.map((alcohol) => (
           <AlcoholCard key={alcohol.id} alcohol={alcohol} />
         ))}

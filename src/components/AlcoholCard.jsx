@@ -1,14 +1,16 @@
 function AlcoholCard({ alcohol }) {
   return (
-    <div className="alcohol__card">
-      <h3>{alcohol.name}</h3>
-      <p>Type: {alcohol.type}</p>
-      <p>Country: {alcohol.countryOfOrigin}</p>
-      <p>ABV: {alcohol.abv}%</p>
-      <p>
+    <div className="alcohol-card">
+      <h3 className="alcohol-card__title">{alcohol.name}</h3>
+      <p className="alcohol-card__field">Type: {alcohol.type}</p>
+      <p className="alcohol-card__field">Country: {alcohol.countryOfOrigin}</p>
+      <p className="alcohol-card__field">ABV: {alcohol.abv}%</p>
+      <p className="alcohol-card__price">
         Price: {alcohol.price} {alcohol.currency}
       </p>
-      <p>Description: {alcohol.description}</p>
+      <p className="alcohol-card__description">
+        Description: {alcohol.description}
+      </p>
     </div>
   );
 }

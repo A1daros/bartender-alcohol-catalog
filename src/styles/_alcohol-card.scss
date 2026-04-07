@@ -1,0 +1,50 @@
+.alcohol-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content:flex-start;
+    text-align: left;
+    
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 16px;
+
+    background: #1A1A1D;
+    color: #ddd;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+
+    &__field {
+        font-size: 16px;
+    }
+
+    &__title {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    &__price {
+        margin-top: 8px;
+        font-weight: 600;
+        font-size: 20px;
+        color: #2a7;
+
+        &:hover {
+            color: #3fbf6f;
+        }
+    }
+
+    &__description {
+        font-size: 14px;
+        color: #cecece;
+    }
+
+    &:hover {
+        background: linear-gradient(135deg, #C89B3C, #8B5E3C);
+        color: #fff;
+        transform: scale(1.02);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.6), 0 0 10px rgba(200,155,60,0.4);
+        border: 1px solid #C89B3C;
+    }
+}
