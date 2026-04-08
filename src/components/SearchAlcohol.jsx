@@ -3,7 +3,7 @@ function SearchAlcohol({ query, setQuery }) {
     <div className="search">
       <input
         type="text"
-        placeholder="Wirte a title"
+        placeholder="Write a title"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
       />

@@ -3,7 +3,6 @@ import "./App.scss";
 import AlcoholCard from "./components/AlcoholCard";
 import CategotyFilter from "./components/CategoryFilter";
 import SortControls from "./components/SortControls";
-import SearchByName from "./components/SearchAlcohol";
 import SearchAlcohol from "./components/SearchAlcohol";
 
 function App() {
