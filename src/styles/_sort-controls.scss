@@ -1,0 +1,27 @@
+.sort {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+
+  &__button {
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #1A1A1D;
+    color: #ddd;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #2a2a2d;
+      border-color: #aaa;
+    }
+
+    &--active {
+      background: linear-gradient(135deg, #C89B3C, #8B5E3C);
+      color: #fff;
+      border: 1px solid #C89B3C;
+    }
+  }
+}

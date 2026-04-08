@@ -2,12 +2,14 @@ import { useEffect, useState } from "react";
 import "./App.scss";
 import AlcoholCard from "./components/AlcoholCard";
 import CategotyFilter from "./components/CategoryFilter";
+import SortControls from "./components/SortControls";
 
 function App() {
   const [alcohols, setAlcohols] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [selectedType, setSelectedType] = useState("All");
+  const [sortBy, setSortBy] = useState("none");
 
   useEffect(() => {
     fetch("/data/alcohol.json")
@@ -39,6 +41,16 @@ function App() {
       ? alcohols
       : alcohols.filter((alcohol) => alcohol.type === selectedType);
   const categories = ["All", "Whiskey", "Gin", "Rum", "Tequila"];
+  const soretedAlcohols = [...filteredAlcohols].sort((a, b) => {
+    if (sortBy === "price") {
+      return a.price - b.price;
+    }
+
+    if (sortBy === "abv") {
+      return a.abv - b.abv;
+    }
+    return 0;
+  });
 
   return (
     <div className="app">
@@ -48,8 +60,9 @@ function App() {
         selectedType={selectedType}
         setSelectedType={setSelectedType}
       />
+      <SortControls sortBy={sortBy} setSortBy={setSortBy} />
       <div className="app__catalog">
-        {filteredAlcohols.map((alcohol) => (
+        {soretedAlcohols.map((alcohol) => (
           <AlcoholCard key={alcohol.id} alcohol={alcohol} />
         ))}
       </div>
