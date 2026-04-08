@@ -3,6 +3,8 @@ import "./App.scss";
 import AlcoholCard from "./components/AlcoholCard";
 import CategotyFilter from "./components/CategoryFilter";
 import SortControls from "./components/SortControls";
+import SearchByName from "./components/SearchAlcohol";
+import SearchAlcohol from "./components/SearchAlcohol";
 
 function App() {
   const [alcohols, setAlcohols] = useState([]);
@@ -10,6 +12,7 @@ function App() {
   const [error, setError] = useState(null);
   const [selectedType, setSelectedType] = useState("All");
   const [sortBy, setSortBy] = useState("none");
+  const [query, setQuery] = useState("");
 
   useEffect(() => {
     fetch("/data/alcohol.json")
@@ -41,7 +44,10 @@ function App() {
       ? alcohols
       : alcohols.filter((alcohol) => alcohol.type === selectedType);
   const categories = ["All", "Whiskey", "Gin", "Rum", "Tequila"];
-  const soretedAlcohols = [...filteredAlcohols].sort((a, b) => {
+  const searchedAlcohols = filteredAlcohols.filter((alcohol) =>
+    alcohol.name.toLowerCase().includes(query.toLowerCase()),
+  );
+  const soretedAlcohols = [...searchedAlcohols].sort((a, b) => {
     if (sortBy === "price") {
       return a.price - b.price;
     }
@@ -61,6 +67,7 @@ function App() {
         setSelectedType={setSelectedType}
       />
       <SortControls sortBy={sortBy} setSortBy={setSortBy} />
+      <SearchAlcohol query={query} setQuery={setQuery} />
       <div className="app__catalog">
         {soretedAlcohols.map((alcohol) => (
           <AlcoholCard key={alcohol.id} alcohol={alcohol} />

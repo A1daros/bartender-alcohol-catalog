@@ -1,0 +1,21 @@
+.search {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+
+  input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250px;
+    background: #1A1A1D;
+    color: #ddd;
+    transition: all 0.3s ease;
+
+    &:focus {
+      border-color: #C89B3C;
+      outline: none;
+      box-shadow: 0 0 6px rgba(200, 155, 60, 0.6);
+    }
+  }
+}
