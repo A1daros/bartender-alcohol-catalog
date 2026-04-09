@@ -4,6 +4,7 @@ import AlcoholCard from "./components/AlcoholCard";
 import CategotyFilter from "./components/CategoryFilter";
 import SortControls from "./components/SortControls";
 import SearchAlcohol from "./components/SearchAlcohol";
+import AnalyticsPanel from "./components/AnalyticsPanel";
 
 function App() {
   const [alcohols, setAlcohols] = useState([]);
@@ -56,6 +57,14 @@ function App() {
     }
     return 0;
   });
+  const sumPrice = soretedAlcohols.reduce(
+    (total, alcohol) => total + alcohol.price,
+    0,
+  );
+  const sumAbv = soretedAlcohols.reduce(
+    (total, alcohol) => total + alcohol.abv,
+    0,
+  );
 
   return (
     <div className="app">
@@ -67,6 +76,11 @@ function App() {
       />
       <SortControls sortBy={sortBy} setSortBy={setSortBy} />
       <SearchAlcohol query={query} setQuery={setQuery} />
+      <AnalyticsPanel
+        soretedAlcohols={soretedAlcohols}
+        sumPrice={sumPrice}
+        sumAbv={sumAbv}
+      />
       <div className="app__catalog">
         {soretedAlcohols.map((alcohol) => (
           <AlcoholCard key={alcohol.id} alcohol={alcohol} />

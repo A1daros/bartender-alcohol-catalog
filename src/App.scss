@@ -19,4 +19,18 @@
         gap: 16px;
         padding: 20px;
     }
+
+    &__average {
+        border: 1px solid #ccc;
+        border-radius: 12px;
+        padding: 16px;
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+        background: #1A1A1D;
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: 600;
+        color: #2a7;
+    }
 }
