@@ -11,6 +11,11 @@ function AlcoholCard({ alcohol }) {
       <p className="alcohol-card__description">
         Description: {alcohol.description}
       </p>
+      <img
+        className="alcohol-card__image"
+        src={alcohol.image}
+        alt="alcohol-images"
+      />
     </div>
   );
 }

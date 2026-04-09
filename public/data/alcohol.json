@@ -8,7 +8,8 @@
     "countryOfOrigin": "Ireland",
     "description": "Smooth Irish blended whiskey with notes of vanilla and toasted wood.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/jameson.jpg"
   },
   {
     "id": 2,
@@ -19,7 +20,8 @@
     "countryOfOrigin": "USA",
     "description": "Classic Tennessee whiskey with a mellow flavor and hints of caramel.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/jack-daniels.jpg"
   },
   {
     "id": 3,
@@ -30,7 +32,8 @@
     "countryOfOrigin": "Scotland",
     "description": "Premium blended Scotch whisky aged 12 years, rich and smooth.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/chivas-regal_12.jpg"
   },
   {
     "id": 4,
@@ -41,7 +44,8 @@
     "countryOfOrigin": "Scotland",
     "description": "Single malt Scotch whisky with fruity and floral notes.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/glenlivet.jpg"
   },
   {
     "id": 5,
@@ -52,7 +56,8 @@
     "countryOfOrigin": "England",
     "description": "London dry gin with bold juniper and citrus flavors.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/beefeater.jpg"
   },
   {
     "id": 6,
@@ -63,7 +68,8 @@
     "countryOfOrigin": "England",
     "description": "Distinctive gin infused with botanicals, smooth and aromatic.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/bombay-sapphire.jpg"
   },
   {
     "id": 7,
@@ -74,7 +80,8 @@
     "countryOfOrigin": "England",
     "description": "Classic gin with strong juniper character and crisp finish.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/tanqueray.jpg"
   },
   {
     "id": 8,
@@ -85,29 +92,32 @@
     "countryOfOrigin": "Scotland",
     "description": "Unique gin infused with cucumber and rose petals.",
     "volume": 0.7,
-    "abv": 41
+    "abv": 41,
+    "image": "/images/hendrick's.jpg"
   },
   {
     "id": 9,
     "type": "Rum",
-    "name": "Havana Club",
+    "name": "Havana Club 3",
     "price": 28,
     "currency": "USD",
     "countryOfOrigin": "Cuba",
     "description": "Popular Cuban rum with balanced flavor, perfect for cocktails.",
     "volume": 0.7,
-    "abv": 37.5
+    "abv": 37.5,
+    "image": "/images/havana-club_3.jpg"
   },
   {
     "id": 10,
     "type": "Rum",
-    "name": "Santiago de Cuba",
+    "name": "Santiago de Cuba 8",
     "price": 32,
     "currency": "USD",
     "countryOfOrigin": "Cuba",
     "description": "Traditional Cuban rum with smooth taste and light sweetness.",
     "volume": 0.7,
-    "abv": 38
+    "abv": 38,
+    "image": "/images/santiago-de-cuba_8.jpg"
   },
   {
     "id": 11,
@@ -118,9 +128,8 @@
     "countryOfOrigin": "Philippines",
     "description": "Sweet and fruity rum with hints of vanilla and honey.",
     "volume": 0.7,
-    "abv": 40
-
-    
+    "abv": 40,
+    "image": "/images/don-papa.jpg"
   },
   {
     "id": 12,
@@ -131,18 +140,20 @@
     "countryOfOrigin": "Guatemala",
     "description": "Premium aged rum with notes of caramel, vanilla, and spices.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/zacapa.jpg"
   },
   {
     "id": 13,
     "type": "Tequila",
-    "name": "Olmeca",
+    "name": "Olmeca Silver",
     "price": 27,
     "currency": "USD",
     "countryOfOrigin": "Mexico",
     "description": "Smooth tequila with herbal notes, ideal for shots and cocktails.",
     "volume": 0.7,
-    "abv": 38
+    "abv": 38,
+    "image": "/images/olmeca-silver.jpg"
   },
   {
     "id": 14,
@@ -153,7 +164,8 @@
     "countryOfOrigin": "Mexico",
     "description": "Authentic tequila made from 100% agave, crisp and fresh.",
     "volume": 0.7,
-    "abv": 38
+    "abv": 38,
+    "image": "/images/el-jimador.jpg"
   },
   {
     "id": 15,
@@ -164,7 +176,8 @@
     "countryOfOrigin": "Mexico",
     "description": "Vibrant tequila with fruity and spicy notes.",
     "volume": 0.7,
-    "abv": 40
+    "abv": 40,
+    "image": "/images/espolon.jpg"
   },
   {
     "id": 16,
@@ -175,6 +188,7 @@
     "countryOfOrigin": "Mexico",
     "description": "World-famous tequila with balanced flavor, widely used in cocktails.",
     "volume": 0.7,
-    "abv": 38
+    "abv": 38,
+    "image": "/images/jose-cuervo.jpg"
   }
 ]
