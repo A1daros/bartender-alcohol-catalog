@@ -1,6 +1,6 @@
-function AlcoholCard({ alcohol }) {
+function AlcoholCard({ alcohol, onClick }) {
   return (
-    <div className="alcohol-card">
+    <div className="alcohol-card" onClick={onClick}>
       <h3 className="alcohol-card__title">{alcohol.name}</h3>
       <p className="alcohol-card__field">Type: {alcohol.type}</p>
       <p className="alcohol-card__field">Country: {alcohol.countryOfOrigin}</p>

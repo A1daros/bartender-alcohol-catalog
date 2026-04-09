@@ -5,6 +5,7 @@ import CategotyFilter from "./components/CategoryFilter";
 import SortControls from "./components/SortControls";
 import SearchAlcohol from "./components/SearchAlcohol";
 import AnalyticsPanel from "./components/AnalyticsPanel";
+import Modal from "./components/Modal";
 
 function App() {
   const [alcohols, setAlcohols] = useState([]);
@@ -13,6 +14,7 @@ function App() {
   const [selectedType, setSelectedType] = useState("All");
   const [sortBy, setSortBy] = useState("none");
   const [query, setQuery] = useState("");
+  const [selectedAlcohol, setSelectedAlcohol] = useState(null);
 
   useEffect(() => {
     fetch("/data/alcohol.json")
@@ -83,9 +85,17 @@ function App() {
       />
       <div className="app__catalog">
         {soretedAlcohols.map((alcohol) => (
-          <AlcoholCard key={alcohol.id} alcohol={alcohol} />
+          <AlcoholCard
+            key={alcohol.id}
+            alcohol={alcohol}
+            onClick={() => setSelectedAlcohol(alcohol)}
+          />
         ))}
       </div>
+      <Modal
+        alcohol={selectedAlcohol}
+        onClose={() => setSelectedAlcohol(null)}
+      />
     </div>
   );
 }
