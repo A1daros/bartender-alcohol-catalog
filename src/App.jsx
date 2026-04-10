@@ -7,6 +7,7 @@ import SortControls from "./components/SortControls";
 import SearchAlcohol from "./components/SearchAlcohol";
 import AnalyticsPanel from "./components/AnalyticsPanel";
 import Modal from "./components/Modal";
+import useAnalytics from "./hooks/useAnalytics";
 
 function App() {
   const [alcohols, setAlcohols] = useState([]);
@@ -19,6 +20,7 @@ function App() {
 
   const categories = ["All", "Whiskey", "Gin", "Rum", "Tequila"];
   const sortedAlcohols = useAlcohols(alcohols, selectedType, sortBy, query);
+  const { sumPrice, sumAbv } = useAnalytics(sortedAlcohols);
   const handleSelectAlcohol = useCallback(
     (alcohol) => {
       setSelectedAlcohol(alcohol);
@@ -54,14 +56,6 @@ function App() {
     return <div>Error: {error}</div>;
   }
 
-  const sumPrice = sortedAlcohols.reduce(
-    (total, alcohol) => total + alcohol.price,
-    0,
-  );
-  const sumAbv = sortedAlcohols.reduce(
-    (total, alcohol) => total + alcohol.abv,
-    0,
-  );
   return (
     <div className="app">
       <h1 className="app__title">Alcohol Catalog</h1>
