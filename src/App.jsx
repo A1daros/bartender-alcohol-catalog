@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import useAlcohols from "./hooks/useAlcohols";
 import "./App.scss";
 import AlcoholCard from "./components/AlcoholCard";
@@ -8,6 +8,7 @@ import SearchAlcohol from "./components/SearchAlcohol";
 import AnalyticsPanel from "./components/AnalyticsPanel";
 import Modal from "./components/Modal";
 import useAnalytics from "./hooks/useAnalytics";
+import useModal from "./hooks/useModal";
 
 function App() {
   const [alcohols, setAlcohols] = useState([]);
@@ -16,20 +17,11 @@ function App() {
   const [selectedType, setSelectedType] = useState("All");
   const [sortBy, setSortBy] = useState("none");
   const [query, setQuery] = useState("");
-  const [selectedAlcohol, setSelectedAlcohol] = useState(null);
 
   const categories = ["All", "Whiskey", "Gin", "Rum", "Tequila"];
   const sortedAlcohols = useAlcohols(alcohols, selectedType, sortBy, query);
   const { sumPrice, sumAbv } = useAnalytics(sortedAlcohols);
-  const handleSelectAlcohol = useCallback(
-    (alcohol) => {
-      setSelectedAlcohol(alcohol);
-    },
-    [setSelectedAlcohol],
-  );
-  const handleCloseModal = useCallback(() => {
-    setSelectedAlcohol(null);
-  }, [setSelectedAlcohol]);
+  const { selectedAlcohol, openModal, closeModal } = useModal();
 
   useEffect(() => {
     fetch("/data/alcohol.json")
@@ -76,11 +68,11 @@ function App() {
           <AlcoholCard
             key={alcohol.id}
             alcohol={alcohol}
-            onClick={() => handleSelectAlcohol(alcohol)}
+            onClick={() => openModal(alcohol)}
           />
         ))}
       </div>
-      <Modal alcohol={selectedAlcohol} onClose={() => handleCloseModal(null)} />
+      <Modal alcohol={selectedAlcohol} onClose={closeModal} />
     </div>
   );
 }
