@@ -1,3 +1,5 @@
+import React from "react";
+
 function AlcoholCard({ alcohol, onClick }) {
   return (
     <div className="alcohol-card" onClick={onClick}>
@@ -20,4 +22,4 @@ function AlcoholCard({ alcohol, onClick }) {
   );
 }
 
-export default AlcoholCard;
+export default React.memo(AlcoholCard);

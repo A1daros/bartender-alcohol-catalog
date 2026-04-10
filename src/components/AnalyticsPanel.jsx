@@ -1,3 +1,5 @@
+import React from "react";
+
 function AnalyticsPanel({ sortedAlcohols, sumPrice, sumAbv }) {
   return (
     <div className="app__average">
@@ -10,4 +12,4 @@ function AnalyticsPanel({ sortedAlcohols, sumPrice, sumAbv }) {
   );
 }
 
-export default AnalyticsPanel;
+export default React.memo(AnalyticsPanel);
