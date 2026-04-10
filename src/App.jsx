@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import useAlcohols from "./hooks/useAlcohols";
 import "./App.scss";
 import AlcoholCard from "./components/AlcoholCard";
 import CategotyFilter from "./components/CategoryFilter";
@@ -15,6 +16,9 @@ function App() {
   const [sortBy, setSortBy] = useState("none");
   const [query, setQuery] = useState("");
   const [selectedAlcohol, setSelectedAlcohol] = useState(null);
+
+  const categories = ["All", "Whiskey", "Gin", "Rum", "Tequila"];
+  const sortedAlcohols = useAlcohols(alcohols, selectedType, sortBy, query);
 
   useEffect(() => {
     fetch("/data/alcohol.json")
@@ -41,33 +45,14 @@ function App() {
     return <div>Error: {error}</div>;
   }
 
-  const filteredAlcohols =
-    selectedType === "All"
-      ? alcohols
-      : alcohols.filter((alcohol) => alcohol.type === selectedType);
-  const categories = ["All", "Whiskey", "Gin", "Rum", "Tequila"];
-  const searchedAlcohols = filteredAlcohols.filter((alcohol) =>
-    alcohol.name.toLowerCase().includes(query.toLowerCase()),
-  );
-  const soretedAlcohols = [...searchedAlcohols].sort((a, b) => {
-    if (sortBy === "price") {
-      return a.price - b.price;
-    }
-
-    if (sortBy === "abv") {
-      return a.abv - b.abv;
-    }
-    return 0;
-  });
-  const sumPrice = soretedAlcohols.reduce(
+  const sumPrice = sortedAlcohols.reduce(
     (total, alcohol) => total + alcohol.price,
     0,
   );
-  const sumAbv = soretedAlcohols.reduce(
+  const sumAbv = sortedAlcohols.reduce(
     (total, alcohol) => total + alcohol.abv,
     0,
   );
-
   return (
     <div className="app">
       <h1 className="app__title">Alcohol Catalog</h1>
@@ -79,12 +64,12 @@ function App() {
       <SortControls sortBy={sortBy} setSortBy={setSortBy} />
       <SearchAlcohol query={query} setQuery={setQuery} />
       <AnalyticsPanel
-        soretedAlcohols={soretedAlcohols}
+        sortedAlcohols={sortedAlcohols}
         sumPrice={sumPrice}
         sumAbv={sumAbv}
       />
       <div className="app__catalog">
-        {soretedAlcohols.map((alcohol) => (
+        {sortedAlcohols.map((alcohol) => (
           <AlcoholCard
             key={alcohol.id}
             alcohol={alcohol}
