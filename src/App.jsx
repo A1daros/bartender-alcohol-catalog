@@ -9,6 +9,7 @@ import AnalyticsPanel from "./components/AnalyticsPanel";
 import Modal from "./components/Modal";
 import useAnalytics from "./hooks/useAnalytics";
 import useModal from "./hooks/useModal";
+import useFavorites from "./hooks/useFavorites";
 
 function App() {
   const [alcohols, setAlcohols] = useState([]);
@@ -22,6 +23,7 @@ function App() {
   const sortedAlcohols = useAlcohols(alcohols, selectedType, sortBy, query);
   const { sumPrice, sumAbv } = useAnalytics(sortedAlcohols);
   const { selectedAlcohol, openModal, closeModal } = useModal();
+  const { favorites, addFavorite, removeFavorite } = useFavorites();
 
   useEffect(() => {
     fetch("/data/alcohol.json")
@@ -69,6 +71,12 @@ function App() {
             key={alcohol.id}
             alcohol={alcohol}
             onClick={() => openModal(alcohol)}
+            onToggleFavorite={() =>
+              favorites.some((fav) => fav.id === alcohol.id)
+                ? removeFavorite(alcohol.id)
+                : addFavorite(alcohol)
+            }
+            isFavorite={favorites.some((fav) => fav.id === alcohol.id)}
           />
         ))}
       </div>

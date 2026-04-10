@@ -1,6 +1,6 @@
 import React from "react";
 
-function AlcoholCard({ alcohol, onClick }) {
+function AlcoholCard({ alcohol, onClick, onToggleFavorite, isFavorite }) {
   return (
     <div className="alcohol-card" onClick={onClick}>
       <h3 className="alcohol-card__title">{alcohol.name}</h3>
@@ -18,6 +18,15 @@ function AlcoholCard({ alcohol, onClick }) {
         src={alcohol.image}
         alt="alcohol-images"
       />
+      <button
+        className={`favorite-btn ${isFavorite ? "active" : ""}`}
+        onClick={(e) => {
+          e.stopPropagation(); // щоб не відкривати модалку при кліку на кнопку
+          onToggleFavorite();
+        }}
+      >
+        {isFavorite ? "★" : "☆"}
+      </button>
     </div>
   );
 }
