@@ -1,4 +1,4 @@
-function CategotyFilter({ categories, selectedType, setSelectedType }) {
+function CategoryFilter({ categories, selectedType, setSelectedType }) {
   return (
     <div className="filter">
       {categories.map((type) => (
@@ -14,4 +14,4 @@ function CategotyFilter({ categories, selectedType, setSelectedType }) {
   );
 }
 
-export default CategotyFilter;
+export default CategoryFilter;

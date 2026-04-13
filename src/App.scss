@@ -35,3 +35,44 @@
         color: #2a7;
     }
 }
+
+@media (max-width: 1024px) {
+  .app__catalog {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .app__catalog {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filter,
+.sort,
+.search {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+
+    // кнопки фільтрів
+    .filter__button {
+      width: 100%;
+    }
+
+    // кнопки сортування
+    .sort__button {
+      width: 100%;
+    }
+
+    // інпут пошуку
+    input {
+      width: 100%;
+    }
+  }
+}
