@@ -5,12 +5,12 @@
     justify-content: space-between;
     text-align: left;
     
-    border: 1px solid #ccc;
+    border: 1px solid $border-color;
     border-radius: 12px;
     padding: 16px;
 
-    background: #1A1A1D;
-    color: #ddd;
+    background: $background;
+    color: $main-text;
     box-shadow: 0 2px 6px rgba(0,0,0,0.1);
     transition: all 0.3s ease;
 
@@ -28,29 +28,29 @@
         margin-top: 8px;
         font-weight: 600;
         font-size: 20px;
-        color: #2a7;
+        color: $analytics-color;
 
         &:hover {
-            color: #3fbf6f;
+            color: $analytics-hover-color;
         }
     }
 
     &__description {
         font-size: 14px;
-        color: #cecece;
+        color: $description-color;
     }
 
     &:hover {
-        background: linear-gradient(135deg, #C89B3C, #8B5E3C);
-        color: #fff;
+        background: linear-gradient(135deg, $primary-color, $secondary-color);
+        color: $active-text;
         transform: scale(1.02);
-        box-shadow: 0 10px 25px rgba(0,0,0,0.6), 0 0 10px rgba(200,155,60,0.4);
-        border: 1px solid #C89B3C;
+        box-shadow: 0 10px 25px $hover-box-shadow-gradient1, 0 0 10px $hover-box-shadow-gradient2;
+        border: 1px solid $primary-color;
     }
 
     &__image {
         border-radius: 8px;
-        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        box-shadow: 0 2px 6px $image-box-shadow;
         aspect-ratio: 1 / 1;
         object-fit: cover;
     }
