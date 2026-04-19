@@ -1,29 +1,34 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import logo from "../assets/aldbrew.png";
 
 function Header() {
   return (
     <header className="header">
       <div className="container">
-        <div className="header__container">
-          <div className="top-bar">
-            <Link className="top-bar__logo-link" to="/">
-              <img className="top-bar__logo" src={logo} alt="Logo" />
-            </Link>
+        <div className="top-bar">
+          <Link className="top-bar__logo-link" to="/">
+            <img className="top-bar__logo" src={logo} alt="Logo" />
+          </Link>
+          <div className="top-bar__icons">
+            <Link className="fas fa-shopping-cart" to="/cart"></Link>
           </div>
         </div>
-      </div>
 
-      <nav className="nav">
-        <ul className="nav-list">
-          <li className="nav-item">
-            <Link to="/">Welcome Page</Link>
-          </li>
-          <li className="nav-item">
-            <Link to="/catalog">Catalog Page</Link>
-          </li>
-        </ul>
-      </nav>
+        <nav className="nav">
+          <ul className="nav__list">
+            <li className="nav__item">
+              <NavLink className="nav__link" to="/">
+                Welcome Page
+              </NavLink>
+            </li>
+            <li className="nav__item">
+              <NavLink className="nav__link" to="/catalog">
+                Catalog Page
+              </NavLink>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
   );
 }

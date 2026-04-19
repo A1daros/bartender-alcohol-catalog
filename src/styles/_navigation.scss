@@ -1,0 +1,54 @@
+.nav { 
+    &__list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        gap: 16px;
+    }
+
+    &__item {
+        text-decoration: none;
+        color: $main-text;
+        font-size: 18px;
+        transition: color 0.3s;
+    }
+
+    &__link {
+        position: relative;
+        text-decoration: none;
+        color: $main-text;
+        font-size: 18px;
+        transition: color 0.3s;
+
+        &:hover {
+            color: $analytics-color;
+        }
+
+        &.active {
+            color: $primary-color;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            display: block;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            border-radius: 8px;
+            background: $primary-color;
+            transition: width 0.3s;
+        }
+
+        &.active::after,
+        &:hover::after {
+            width: 100%;
+        }
+    }
+}
