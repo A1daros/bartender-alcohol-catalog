@@ -1,13 +1,13 @@
 function About() {
   return (
     <section className="about-wrapper">
-      <article className="about">
+      <div className="about">
         <h2 className="about__title">About Project</h2>
         <p className="about__description">
           The site is created as a practical guide to the world of alcohol -
           from basic categories to specific brands and their features
         </p>
-      </article>
+      </div>
 
       <div className="goals">
         <h3 className="goals__title">Our main Goals:</h3>
@@ -28,7 +28,7 @@ function About() {
         <h3 className="expert__title">What is special about us?</h3>
         <p className="expert__description">
           The project combines a theoretical base with practical experience as a{" "}
-          <strong>senior bartender</strong>. This allows us to provide not only
+          <strong>Senior Bartender</strong>. This allows us to provide not only
           descriptions, but also real recommendations from the industry.
         </p>
       </article>

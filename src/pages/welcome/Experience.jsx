@@ -32,7 +32,7 @@ function Experience() {
 
           <div className="experience__lists">
             <div className="experience__list-group">
-              <h3>What i do:</h3>
+              <h3 className="experience__subtitle">What i do:</h3>
               <ul className="experience__list">
                 <li className="experience__list-item">
                   Distribute work among staff and prescribe work schedules
@@ -44,13 +44,15 @@ function Experience() {
                   Conducting a sales analysis
                 </li>
                 <li className="experience__list-item">
-                  Re-accounting for goods
+                  Inventory management for goods
                 </li>
               </ul>
             </div>
 
             <div className="experience__list-group">
-              <h3>What this gives to the project:</h3>
+              <h3 className="experience__subtitle">
+                What this gives to the project:
+              </h3>
               <ul className="experience__list">
                 <li className="experience__list-item">
                   Real recommendations based on practical skills

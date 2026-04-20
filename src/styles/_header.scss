@@ -1,47 +1,47 @@
 .header {
-    background: $background;
-    color: $main-text;
-    padding: 20px 30px;
+  background: $background;
+  color: $main-text;
+  padding: 20px 30px;
+  border: 2px solid $primary-color;
 
-    &__content {
-        display: flex;
-        justify-content: space-between;
-        flex-direction: column;
-    }
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+  }
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &__logo-link {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+  }
 
-    &__logo-link {
-        display: flex;
+  &__logo {
+    height: 80px;
+    width: 80px;
+  }
 
-    }
+  &__icons {
+    display: flex;
+    gap: 16px;
+  }
 
-    &__logo {
-        height: 80px;
-        width: 80px;
-    }
-
-    &__icons {
-        display: flex;
-        gap: 16px;
-    }
-
-    &__icon {
-        font-size: 24px;
-        color: $analytics-color;
-        text-decoration: none;
-    }
+  &__icon {
+    font-size: 24px;
+    color: $analytics-color;
+    text-decoration: none;
+  }
 }
