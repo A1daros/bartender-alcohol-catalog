@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       <Header />
-      {/* <AsideMenu /> */}
+      <AsideMenu />
       <Routes>
         <Route path="/" element={<WelcomePage />}></Route>
         <Route path="/catalog" element={<CatalogPage />}></Route>

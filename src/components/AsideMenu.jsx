@@ -20,26 +20,30 @@ function AsideMenu() {
               <NavLink to="/">Home</NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="catalog">Catalog</NavLink>
+              <NavLink to="/catalog">Catalog</NavLink>
             </li>
           </ul>
           <h3 className="sidebar-nav__title">Categories</h3>
           <ul className="sidebar-nav__list">
             <li className="sidebar-nav__list-item">
-              <NavLink to="/">Whiskey</NavLink>
+              <NavLink to="/catalog/whiskey">Whiskey</NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="/">Gin</NavLink>
+              <NavLink to="/catalog/gin">Gin</NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="/">Rum</NavLink>
+              <NavLink to="/catalog/rum">Rum</NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="/">Tequila</NavLink>
+              <NavLink to="/catalog/tequila">Tequila</NavLink>
             </li>
           </ul>
           <h3 className="sidebar-nav__title">Personal</h3>
-          <NavLink to="/">Favorites</NavLink>
+          <ul className="sidebar-nav__list">
+            <li className="sidebar-nav__list-item">
+              <NavLink to="/catalog/favorites">Favorites</NavLink>
+            </li>
+          </ul>
         </div>
 
         <div className="sidebar__personal">
