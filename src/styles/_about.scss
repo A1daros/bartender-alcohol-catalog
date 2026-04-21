@@ -60,7 +60,8 @@
   }
 
   .expert {
-    background: $background-hover;
+    background: linear-gradient(145deg, $background-hover, $background);
+    border: 1px solid rgba($primary-color, 0.2);
     color: $main-text;
     padding: 50px;
     border-radius: 15px;

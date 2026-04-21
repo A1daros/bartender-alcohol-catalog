@@ -1,54 +1,42 @@
-.nav { 
-    &__list {
-        margin: 0;
-        padding: 0;
-        list-style: none;
+.nav {
+  &__list {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+  }
 
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-direction: row;
-        gap: 16px;
+  &__link {
+    position: relative;
+    text-decoration: none;
+    color: $main-text;
+    font-weight: 500;
+    transition: color 0.3s;
+
+    &:hover {
+      color: $analytics-color;
     }
 
-    &__item {
-        text-decoration: none;
-        color: $main-text;
-        font-size: 18px;
-        transition: color 0.3s;
+    &.active {
+      color: $primary-color;
+      position: relative;
     }
 
-    &__link {
-        position: relative;
-        text-decoration: none;
-        color: $main-text;
-        font-size: 18px;
-        transition: color 0.3s;
-
-        &:hover {
-            color: $analytics-color;
-        }
-
-        &.active {
-            color: $primary-color;
-        }
-
-        &::after {
-            content: "";
-            position: absolute;
-            display: block;
-            bottom: -4px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            border-radius: 8px;
-            background: $primary-color;
-            transition: width 0.3s;
-        }
-
-        &.active::after,
-        &:hover::after {
-            width: 100%;
-        }
+    &::after {
+      content: "";
+      position: absolute;
+      display: block;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      border-radius: 8px;
+      background: $primary-color;
+      transition: width 0.3s;
     }
+
+    &.active::after,
+    &:hover::after {
+      width: 100%;
+    }
+  }
 }

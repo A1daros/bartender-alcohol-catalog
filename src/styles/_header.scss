@@ -1,16 +1,19 @@
 .header {
   background: $background;
+  backdrop-filter: blur(10px);
   position: sticky;
-  color: $main-text;
-  padding: 20px 30px;
-  border: 2px solid $primary-color;
   top: 0;
-  z-index: 1000;
+  z-index: $z-index-header;
+  padding: 15px 30px;
+  border-bottom: 1px solid rgba($primary-color, 0.3);
+  color: $main-text;
 
   &__container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
   }
 }
 
