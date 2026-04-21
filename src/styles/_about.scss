@@ -5,7 +5,7 @@
   display: flex;
   flex-direction: column;
   gap: 60px;
-  color: #333;
+  color: $text-muted;
 
   .about {
     text-align: center;
@@ -22,15 +22,16 @@
     &__description {
       font-size: 1.2rem;
       line-height: 1.6;
-      color: #555;
+      color: $text-muted;
     }
   }
 
   .goals {
-    background-color: #fdfaf6;
+    background-color: $background-hover;
+    color: $main-text;
     padding: 40px;
     border-radius: 12px;
-    border-left: 5px solid #f1c40f;
+    border-left: 5px solid $primary-color;
 
     &__list {
       list-style: none;
@@ -38,6 +39,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 20px;
+      color: $main-text;
 
       &-item {
         position: relative;
@@ -49,7 +51,7 @@
           content: "•";
           position: absolute;
           left: 0;
-          color: #f1c40f;
+          color: $primary-color;
           font-size: 1.5rem;
           top: -5px;
         }
@@ -58,15 +60,15 @@
   }
 
   .expert {
-    background: #2c3e50;
-    color: #fff;
+    background: $background-hover;
+    color: $main-text;
     padding: 50px;
     border-radius: 15px;
     text-align: center;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 
     &__title {
-      color: #f1c40f;
+      color: $primary-color;
       font-size: 2rem;
     }
 
@@ -77,7 +79,7 @@
       margin: 0 auto;
 
       strong {
-        color: #f1c40f;
+        color: $primary-color;
         text-transform: uppercase;
         letter-spacing: 1px;
       }
@@ -87,12 +89,12 @@
   @media (max-width: 768px) {
     padding: 40px 15px;
     gap: 40px;
-  }
 
-  .about__title {
-    font-size: 2rem;
-  }
-  .expert {
-    padding: 30px 20px;
+    .about__title {
+      font-size: 2rem;
+    }
+    .expert {
+      padding: 30px 20px;
+    }
   }
 }

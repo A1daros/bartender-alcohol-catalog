@@ -2,16 +2,16 @@
   max-width: 1100px;
   margin: 60px auto;
   padding: 40px 20px;
-  background-color: #fff;
+  background-color: $background-hover;
   border-radius: 8px;
 
   &__title {
     font-family: "Cinzel", serif;
     font-size: 2.5rem;
-    color: #1a1a1a;
+    color: $active-text;
     text-align: center;
     margin-bottom: 50px;
-    border-bottom: 2px solid #f1c40f;
+    border-bottom: 2px solid $primary-color;
     display: inline-block;
     width: 100%;
     padding-bottom: 10px;
@@ -25,41 +25,64 @@
   }
 
   &__stats {
-    background-color: #1a1a1a;
-    color: #fff;
+    background-color: $background;
+    color: $main-text;
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+
+    .experience__list-item {
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      border-bottom: 1px solid $text-muted;
+      padding-bottom: 10px;
+
+      strong {
+        display: block;
+        color: $primary-color;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        margin-bottom: 5px;
+      }
+    }
+
+    .experience__list {
+      list-style: none;
+      padding: 0;
+    }
   }
 
-  .experience__stats .experience__list {
-    list-style: none;
-    padding: 0;
-  }
+  &__details {
+    .experience__list {
+      list-style: none;
+      padding: 0;
+    }
 
-  .experience__stats .experience__list-item {
-    margin-bottom: 20px;
-    font-size: 0.95rem;
-    line-height: 1.4;
-    border-bottom: 1px solid #333;
-    padding-bottom: 10px;
-  }
+    .experience__list-item {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 10px;
+      font-size: 1rem;
+      color: $main-text;
 
-  .experience__stats .experience__list-item strong {
-    display: block;
-    color: #f1c40f;
-    text-transform: uppercase;
-    font-size: 0.8rem;
-    margin-bottom: 5px;
+      &::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: $primary-color;
+        font-weight: bold;
+      }
+    }
   }
 
   &__description {
     font-size: 1.2rem;
     font-style: italic;
-    color: #444;
+    color: $main-text;
     margin-bottom: 30px;
     line-height: 1.6;
-    border-left: 4px solid #f1c40f;
+    border-left: 4px solid $primary-color;
     padding-left: 20px;
   }
 
@@ -72,41 +95,20 @@
   &__subtitle {
     font-family: "Cinzel", serif;
     font-size: 1.2rem;
-    color: #1a1a1a;
+    color: $active-text;
     margin-bottom: 15px;
   }
 
-  .experience__details .experience__list {
-    list-style: none;
-    padding: 0;
-  }
-
-  .experience__details .experience__list-item {
-    position: relative;
-    padding-left: 20px;
-    margin-bottom: 10px;
-    font-size: 1rem;
-    color: #555;
-  }
-
-  .experience__details .experience__list-item::before {
-    content: "—";
-    position: absolute;
-    left: 0;
-    color: #f1c40f;
-    font-weight: bold;
-  }
-
   @media (max-width: 900px) {
-    .experience__container {
+    &__container {
       grid-template-columns: 1fr;
     }
 
-    .experience__stats {
+    &__stats {
       order: 2; /* На мобілці факти будуть під текстом */
     }
 
-    .experience__lists {
+    &__lists {
       grid-template-columns: 1fr;
     }
   }

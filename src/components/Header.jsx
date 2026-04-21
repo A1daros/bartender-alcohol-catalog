@@ -4,7 +4,7 @@ import logo from "../assets/aldbrew.png";
 function Header() {
   return (
     <header className="header">
-      <div className="container">
+      <div className="header__container">
         <div className="top-bar">
           <Link className="top-bar__logo-link" to="/">
             <img className="top-bar__logo" src={logo} alt="Logo" />
