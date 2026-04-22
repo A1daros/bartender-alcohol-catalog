@@ -1,12 +1,15 @@
 import { Link, NavLink } from "react-router-dom";
 import logo from "../assets/aldbrew.png";
 
-function AsideMenu() {
+function AsideMenu({ isOpen, onClose }) {
   return (
-    <aside className="sidebar">
+    <aside className={`sidebar ${isOpen ? "sidebar--open" : ""} `}>
+      <button className="sidebar__close" onClick={onClose}>
+        X
+      </button>
       <div className="container">
         <div className="sidebar-top">
-          <Link className="" to="/">
+          <Link className="sidebar-nav__link" to="/">
             <img className="" src={logo} alt="Logo" />
           </Link>
           <h2 className="sidebar__title">AldBrew</h2>
@@ -17,31 +20,45 @@ function AsideMenu() {
           <h3 className="sidebar-nav__title">Navigation</h3>
           <ul className="sidebar-nav__list">
             <li className="sidebar-nav__list-item">
-              <NavLink to="/">Home</NavLink>
+              <NavLink className="sidebar-nav__link" to="/">
+                Home
+              </NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="/catalog">Catalog</NavLink>
+              <NavLink className="sidebar-nav__link" to="/catalog">
+                Catalog
+              </NavLink>
             </li>
           </ul>
           <h3 className="sidebar-nav__title">Categories</h3>
           <ul className="sidebar-nav__list">
             <li className="sidebar-nav__list-item">
-              <NavLink to="/catalog/whiskey">Whiskey</NavLink>
+              <NavLink className="sidebar-nav__link" to="/catalog/whiskey">
+                Whiskey
+              </NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="/catalog/gin">Gin</NavLink>
+              <NavLink className="sidebar-nav__link" to="/catalog/gin">
+                Gin
+              </NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="/catalog/rum">Rum</NavLink>
+              <NavLink className="sidebar-nav__link" to="/catalog/rum">
+                Rum
+              </NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink to="/catalog/tequila">Tequila</NavLink>
+              <NavLink className="sidebar-nav__link" to="/catalog/tequila">
+                Tequila
+              </NavLink>
             </li>
           </ul>
           <h3 className="sidebar-nav__title">Personal</h3>
           <ul className="sidebar-nav__list">
             <li className="sidebar-nav__list-item">
-              <NavLink to="/catalog/favorites">Favorites</NavLink>
+              <NavLink className="sidebar-nav__link" to="/catalog/favorites">
+                Favorites
+              </NavLink>
             </li>
           </ul>
         </div>

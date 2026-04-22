@@ -1,12 +1,23 @@
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
 .nav {
   &__list {
     display: flex;
     gap: 30px;
     list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__item {
+    position: relative;
   }
 
   &__link {
-    position: relative;
     text-decoration: none;
     color: $main-text;
     font-weight: 500;
@@ -14,6 +25,7 @@
 
     &:hover {
       color: $analytics-color;
+      position: relative;
     }
 
     &.active {
@@ -38,5 +50,27 @@
     &:hover::after {
       width: 100%;
     }
+  }
+}
+
+.burger-menu {
+  display: flex;
+  transition: transform 0.3s ease;
+
+  img {
+    width: 32px;
+    height: auto;
+  }
+
+  &:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 5px $primary-color); // Барний "неоновий" ефект
+  }
+}
+
+@media (max-width: 768px) {
+  .burger-menu {
+    width: 18px;
+    height: auto;
   }
 }
