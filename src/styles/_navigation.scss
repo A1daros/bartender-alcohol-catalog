@@ -52,25 +52,3 @@
     }
   }
 }
-
-.burger-menu {
-  display: flex;
-  transition: transform 0.3s ease;
-
-  img {
-    width: 32px;
-    height: auto;
-  }
-
-  &:hover {
-    transform: scale(1.1);
-    filter: drop-shadow(0 0 5px $primary-color); // Барний "неоновий" ефект
-  }
-}
-
-@media (max-width: 768px) {
-  .burger-menu {
-    width: 18px;
-    height: auto;
-  }
-}

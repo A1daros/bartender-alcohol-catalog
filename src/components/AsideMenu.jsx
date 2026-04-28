@@ -4,9 +4,16 @@ import logo from "../assets/aldbrew.png";
 function AsideMenu({ isOpen, onClose }) {
   return (
     <aside className={`sidebar ${isOpen ? "sidebar--open" : ""} `}>
-      <button className="sidebar__close" onClick={onClose}>
-        X
-      </button>
+      <Link
+        to="#"
+        className="sidebar__close"
+        onClick={(event) => {
+          event.preventDefault();
+          onClose();
+        }}
+      >
+        <img src="/images/icons/close.png" alt="Close menu" />
+      </Link>
       <div className="container">
         <div className="sidebar-top">
           <Link className="sidebar-nav__link" to="/">
@@ -33,22 +40,22 @@ function AsideMenu({ isOpen, onClose }) {
           <h3 className="sidebar-nav__title">Categories</h3>
           <ul className="sidebar-nav__list">
             <li className="sidebar-nav__list-item">
-              <NavLink className="sidebar-nav__link" to="/catalog/whiskey">
+              <NavLink className="sidebar-nav__link" to="/whiskey">
                 Whiskey
               </NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink className="sidebar-nav__link" to="/catalog/gin">
+              <NavLink className="sidebar-nav__link" to="/gin">
                 Gin
               </NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink className="sidebar-nav__link" to="/catalog/rum">
+              <NavLink className="sidebar-nav__link" to="/rum">
                 Rum
               </NavLink>
             </li>
             <li className="sidebar-nav__list-item">
-              <NavLink className="sidebar-nav__link" to="/catalog/tequila">
+              <NavLink className="sidebar-nav__link" to="/tequila">
                 Tequila
               </NavLink>
             </li>
@@ -56,7 +63,7 @@ function AsideMenu({ isOpen, onClose }) {
           <h3 className="sidebar-nav__title">Personal</h3>
           <ul className="sidebar-nav__list">
             <li className="sidebar-nav__list-item">
-              <NavLink className="sidebar-nav__link" to="/catalog/favorites">
+              <NavLink className="sidebar-nav__link" to="/favorites">
                 Favorites
               </NavLink>
             </li>

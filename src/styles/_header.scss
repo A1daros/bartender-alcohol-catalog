@@ -46,12 +46,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: all 0.3 ease;
   padding: 8px;
   border-radius: 50%;
   border: 1px solid transparent;
+  transition: transform 0.3s ease;
+
+  img {
+    width: 32px;
+    height: auto;
+  }
 
   &:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 5px $primary-color); // Барний "неоновий" ефект
     background: rgba($primary-color, 0.1);
     border-color: rgba($primary-color, 0.4);
     box-shadow: 0 0 15px rgba($primary-color, 0.2); // Ефект неонового сяйва
@@ -60,12 +67,11 @@
   &:active {
     transform: scale(0.9); // Ефект натискання
   }
+}
 
-  img {
-    width: 28px;
-    height: 28px;
-    display: block;
-    // Якщо іконка темна, а фон бару темний, додаємо інверсію:
-    // filter: brightness(0) invert(1);
+@media (max-width: 768px) {
+  .burger-menu {
+    width: 18px;
+    height: auto;
   }
 }

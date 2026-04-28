@@ -31,7 +31,7 @@ function Header({ onOpen }) {
                 className="icon burger-menu"
                 to="#"
                 onClick={(event) => {
-                  event.preventDefault;
+                  event.preventDefault();
                   onOpen();
                 }}
               >
